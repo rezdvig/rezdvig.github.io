@@ -1,0 +1,360 @@
+/* ==========================================================================
+   Адаптивность
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .header-inner { gap: 16px; }
+  .nav-link { padding: 9px 11px; }
+  .hero-photo-wrap { width: min(100%, 400px); margin-right: 10px; }
+  .hero-photo-wrap::before { inset: 26px -12px -20px 30px; }
+  .hero-badge--status { left: -18px; }
+  .hero-badge--spec { right: -8px; }
+}
+
+@media (max-width: 1140px) {
+  .journal-summary { grid-template-columns: 1fr; }
+  .total-card { min-height: 230px; gap: 22px; }
+  .total-card p { max-width: 560px; }
+}
+
+@media (max-width: 1100px) {
+  .attention-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .attn-card { min-height: 420px; }
+  .attn-card--dark { grid-column: 1 / -1; min-height: 0; }
+  .attn-card--dark .todo-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
+  .attn-card--dark .todo-list li { border-bottom: 1px solid rgba(255, 255, 255, .1); }
+  .attn-card--dark .attn-foot { padding-top: 20px; }
+  .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 1020px) {
+  .mileage-layout { grid-template-columns: 1fr; }
+  .mileage-side { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+  .notes-card { grid-column: 1 / -1; }
+}
+
+/* ---------- Планшет: мобильная навигация и одноколоночный hero ---------- */
+@media (max-width: 980px) {
+  .nav-toggle { display: inline-flex; }
+  .header-cta { display: none; }
+  .nav {
+    position: fixed;
+    top: calc(var(--header-h) + 8px);
+    left: 14px;
+    right: 14px;
+    z-index: 110;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    margin: 0;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, .09);
+    border-radius: 22px;
+    background: #181a1d;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity .25s, transform .25s var(--ease), visibility .25s;
+  }
+  .site-header.nav-open .nav { opacity: 1; visibility: visible; transform: none; }
+  .nav-link { padding: 13px 14px; border-radius: 14px; font-size: 15px; }
+  .nav-link:hover { background: rgba(255, 255, 255, .07); }
+  .nav-link.is-active { background: rgba(255, 255, 255, .07); }
+  .nav-link.is-active::after {
+    left: auto;
+    right: 16px;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+  }
+  .nav-link--mobile { display: block; }
+
+  .hero {
+    align-items: flex-start;
+    min-height: 0;
+    padding: calc(var(--header-h) + 54px) 0 152px;
+  }
+  .hero-inner { grid-template-columns: 1fr; gap: 44px; }
+  .hero-copy { max-width: 700px; }
+  .hero-title-main { font-size: clamp(3.9rem, 11vw, 6rem); }
+  .hero-lead { max-width: 600px; }
+  .hero-visual { justify-content: center; margin-top: 4px; }
+  .hero-photo-wrap { width: min(74vw, 390px); margin: 0 auto; }
+  .hero-badge--status { left: -26px; }
+  .hero-badge--spec { right: -20px; }
+}
+
+@media (max-width: 900px) {
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .gallery-item { grid-column: span 1 !important; height: 260px; }
+  .gallery-item--wide { grid-column: 1 / -1 !important; height: 360px; }
+  .gallery-item--grille { grid-column: 1 / -1 !important; height: 280px; }
+  .gallery-quote { grid-column: 1 / -1 !important; height: auto; min-height: 220px; }
+
+  .docs-grid { grid-template-columns: 1fr; }
+  .doc-card { min-height: 0; }
+  .doc-top { margin-bottom: 22px; }
+  .doc-card p { max-width: 540px; }
+}
+
+@media (max-width: 840px) {
+  .section-head-row { grid-template-columns: 1fr; gap: 18px; align-items: start; }
+  .section-lead { padding-bottom: 0; }
+
+  .about-grid { grid-template-columns: 1fr; gap: 22px; margin-bottom: 34px; }
+  .about-copy { gap: 18px; }
+  .about-photo { border-radius: 26px; }
+  .about-photo-caption { left: 22px; right: 22px; bottom: 18px; }
+  .about-photo-tag { top: 16px; right: 16px; }
+
+  .cta-inner { grid-template-columns: 1fr; gap: 28px; align-items: start; }
+  .cta-side { padding-bottom: 0; }
+  .cta::before { right: -280px; }
+  .cta::after { right: -100px; }
+
+  .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 28px; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 760px) {
+  .attention-grid { grid-template-columns: 1fr; gap: 16px; }
+  .attn-card { min-height: 0; padding: 28px 24px; }
+  .attn-card--dark { grid-column: auto; }
+  .attn-card--dark .todo-list { display: flex; }
+  .attn-card--dark .todo-list li:not(:last-child) { border-bottom: 0; }
+  .attn-card--dark .attn-foot { margin-top: 0; }
+  .attn-note { margin-top: 4px; }
+}
+
+@media (max-width: 720px) {
+  .stats { margin-top: -72px; }
+  .stats-card { grid-template-columns: repeat(2, minmax(0, 1fr)); border-radius: 24px; }
+  .stat {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    min-height: 0;
+    padding: 20px 18px;
+  }
+  .stat + .stat::before { display: none; }
+  .stat:nth-child(even)::before {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 18px;
+    bottom: 18px;
+    width: 1px;
+    background: var(--line);
+  }
+  .stat:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  .stat-icon { width: 40px; height: 40px; border-radius: 13px; }
+  .stat-icon .icon { width: 20px; height: 20px; }
+  .stat-label { font-size: 10px; }
+  .stat-value { font-size: 1.14rem; }
+
+  .service-grid { grid-template-columns: 1fr; gap: 16px; }
+  .service-card { padding: 24px; }
+  .service-card h3 { font-size: 1.05rem; }
+
+  .chart-card { padding: 24px 20px 16px; }
+  .chart-wrap { height: 310px; }
+  .breakdown-card { padding: 24px 22px 22px; }
+  .total-card { padding: 26px 24px; min-height: 220px; }
+
+  .journal-toolbar { padding: 22px 22px 18px; }
+  .journal-list { padding: 0 22px 8px; }
+  .filters { width: 100%; }
+  .filter { flex: 1; justify-content: center; padding: 0 10px; }
+  .breakdown-legend { grid-template-columns: 1fr; gap: 10px; }
+
+  .doc-card { padding: 24px 22px; }
+}
+
+@media (max-width: 680px) {
+  .journal-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px 14px;
+    align-items: start;
+    padding: 18px 2px;
+  }
+  .journal-date { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 10px; }
+  .journal-main { grid-column: 1; grid-row: 2; }
+  .journal-cost { grid-column: 2; grid-row: 2; }
+  .journal-main h4 { font-size: .97rem; margin-bottom: 4px; }
+  .journal-cost strong { font-size: .97rem; }
+  .journal-cost-empty { display: inline-block; max-width: 108px; font-size: 11px; line-height: 1.35; white-space: normal; }
+
+  .mileage-side { grid-template-columns: 1fr; }
+  .notes-card { grid-column: auto; }
+}
+
+@media (max-width: 640px) {
+  :root { --header-h: 68px; }
+  .brand-mark { width: 34px; height: 34px; }
+  .brand-text strong { font-size: 13px; }
+  .brand-text small { font-size: 9px; }
+
+  .hero { padding: calc(var(--header-h) + 38px) 0 138px; }
+  .hero-inner { gap: 34px; }
+  .hero-watermark { font-size: 43vw; bottom: 180px; }
+  .hero-eyebrow { margin-bottom: 22px; padding: 7px 12px 7px 10px; font-size: 10.5px; letter-spacing: .12em; }
+  .hero-title { margin-bottom: 22px; }
+  .hero-title-top { font-size: clamp(1.45rem, 6vw, 1.9rem); }
+  .hero-title-main { font-size: clamp(3.3rem, 16.2vw, 4.5rem); }
+  .hero-lead { margin-bottom: 26px; font-size: .98rem; line-height: 1.65; }
+  .hero-actions { margin-bottom: 26px; gap: 10px; }
+  .btn { min-height: 50px; padding: 0 20px; font-size: 14px; }
+  .hero-meta { gap: 12px 14px; }
+  .hero-vin { font-size: 11.5px; }
+  .hero-photo-wrap { width: min(75vw, 330px); }
+  .hero-badge--status { top: 20%; left: -14px; gap: 10px; padding: 11px 14px 11px 12px; border-radius: 16px; }
+  .hero-badge--status strong { font-size: 16px; }
+  .hero-badge--spec { right: -10px; bottom: 22px; padding: 12px 16px; border-radius: 17px; }
+  .hero-badge--spec strong { font-size: 21px; }
+  .hero-badge-label { font-size: 8.5px; letter-spacing: .07em; }
+
+  .stats { margin-top: -66px; }
+  .stats-card { border-radius: 22px; }
+  .stat { padding: 17px 15px; gap: 10px; }
+  .stat-value { font-size: 1.06rem; }
+  .stat-value small { margin-left: 3px; font-size: .62em; }
+  .stat-label { font-size: 9.5px; letter-spacing: .07em; margin-bottom: 2px; }
+
+  .section { padding: 68px 0; }
+  .section-head { margin-bottom: 30px; }
+  .eyebrow { margin-bottom: 16px; font-size: 10.5px; letter-spacing: .15em; gap: 10px; }
+  .eyebrow-line { width: 24px; }
+  .section-title { font-size: clamp(1.8rem, 8vw, 2.35rem); line-height: 1.16; letter-spacing: -.045em; }
+  .section-lead { font-size: 15px; line-height: 1.66; }
+
+  .about { padding-top: 64px; }
+  .about-highlight { padding: 22px 20px 22px 24px; border-radius: 20px; }
+  .about-tags li { padding: 8px 12px; font-size: 12px; }
+  .spec-card { padding: 22px 20px 20px; border-radius: 22px; }
+  .spec-head h3 { font-size: 14.5px; }
+  .spec-row { gap: 12px; padding: 12px 0; }
+  .spec-row dt { font-size: 12.5px; }
+  .spec-row dd { font-size: 13.5px; }
+  .vin-value { font-size: 12px; letter-spacing: .035em; }
+  .copy-btn { width: 28px; height: 28px; }
+  .about-photo { border-radius: 22px; }
+  .about-photo img { aspect-ratio: 4 / 3; }
+  .about-photo-caption { left: 18px; right: 18px; bottom: 16px; }
+  .about-photo-title { font-size: 14px; }
+  .about-photo-sub { font-size: 11.5px; }
+  .about-photo-tag { top: 14px; right: 14px; padding: 7px 10px; font-size: 10.5px; }
+
+  .attn-card { padding: 24px 20px; border-radius: 24px; }
+  .attn-card h3 { font-size: 1.2rem; margin-bottom: 20px; }
+  .attn-top { margin-bottom: 18px; }
+  .pill { height: 28px; padding: 0 10px; font-size: 9.5px; }
+  .todo-icon { width: 40px; height: 40px; border-radius: 12px; }
+  .todo-body strong { font-size: 14px; }
+  .next-meta-item { padding: 12px; border-radius: 14px; }
+  .next-meta-item strong { font-size: 12px; }
+  .plan-list li { grid-template-columns: 82px minmax(0, 1fr) auto; padding: 13px 0; }
+  .plan-list strong { font-size: 13.5px; }
+
+  .service-card { padding: 22px 20px; border-radius: 24px; }
+  .status { height: 22px; }
+  .service-card h3 { font-size: 1.04rem; margin-bottom: 18px; }
+  .service-top { margin-bottom: 20px; }
+  .service-icon { width: 42px; height: 42px; border-radius: 13px; }
+  .service-note { margin-top: 18px; font-size: 12px; }
+
+  .journal-toolbar { padding: 20px 18px 16px; gap: 14px; }
+  .journal-toolbar h3 { font-size: 15px; }
+  .journal-list { padding: 0 18px 6px; }
+  .filter { height: 34px; font-size: 12px; padding: 0 8px; gap: 5px; }
+  .total-card { padding: 24px 22px; border-radius: 24px; min-height: 210px; }
+  .total-value { font-size: clamp(2.35rem, 11vw, 3rem); }
+  .total-card p { font-size: 13px; }
+  .breakdown-card { padding: 22px 20px; border-radius: 24px; }
+  .breakdown-head { flex-wrap: wrap; gap: 6px 12px; margin-bottom: 16px; }
+  .breakdown-head h3 { font-size: 14.5px; }
+  .journal-card { border-radius: 24px; }
+
+  .chart-card { padding: 22px 16px 14px; border-radius: 24px; }
+  .chart-head { gap: 10px; margin-bottom: 6px; }
+  .chart-head h3 { font-size: 15.5px; }
+  .chart-legend { font-size: 11px; padding-top: 2px; }
+  .chart-wrap { height: 288px; }
+  .mileage-highlight { padding: 22px 22px 20px; border-radius: 24px; }
+  .highlight-value { font-size: 2.3rem; }
+  .mileage-mini { padding: 16px; border-radius: 20px; }
+  .mileage-mini strong { font-size: 1.12rem; }
+  .notes-card { padding: 20px 20px 12px; border-radius: 24px; }
+  .road-notes li { grid-template-columns: 88px minmax(0, 1fr); gap: 10px; }
+
+  .gallery-grid { gap: 14px; }
+  .gallery-item, .gallery-quote { border-radius: 22px; }
+  .gallery-item--wide { height: 300px; }
+  .gallery-item--grille { height: 240px; }
+  .gallery-item--headlight, .gallery-item--wheel { height: 230px; }
+  .gallery-quote { min-height: 215px; padding: 24px 22px; }
+  .gallery-caption { left: 16px; right: 16px; bottom: 15px; }
+  .gallery-index { top: 14px; left: 14px; }
+  .gallery-zoom { top: 12px; right: 12px; }
+
+  .doc-card { padding: 24px 22px; border-radius: 24px; }
+  .doc-card h3 { font-size: 1.5rem; }
+  .doc-card p { font-size: 14px; }
+
+  .cta { padding: 58px 0; }
+  .cta h2 { font-size: clamp(1.95rem, 8.4vw, 2.6rem); }
+  .cta-side p { font-size: 14.5px; }
+  .cta .btn { width: 100%; }
+
+  .footer { padding: 48px 0 20px; }
+  .footer-top { gap: 28px 20px; padding-bottom: 32px; }
+  .footer-col a, .footer-col span { font-size: 13px; }
+  .footer-bottom { font-size: 11.5px; gap: 12px 16px; }
+
+  .lightbox { padding: 62px 14px 88px; }
+  .lightbox-figure { gap: 12px; }
+  .lightbox-figure img { max-height: calc(100vh - 230px); border-radius: 14px; }
+  .lightbox-figure figcaption { align-items: flex-start; }
+  .lightbox-figure figcaption strong { font-size: 16px; }
+  .lightbox-figure figcaption div span { font-size: 12px; }
+  .lightbox-close { top: 12px; right: 12px; width: 42px; height: 42px; }
+  .lightbox-nav { top: auto; bottom: 20px; transform: none; width: 44px; height: 44px; }
+  .lightbox-prev { left: 18px; }
+  .lightbox-next { right: 18px; }
+}
+
+@media (max-width: 600px) {
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-item { grid-column: 1 !important; height: 250px !important; }
+  .gallery-item--wide { height: 255px !important; }
+  .gallery-item--grille { height: 225px !important; }
+  .gallery-quote { height: auto; min-height: 215px; }
+}
+
+@media (max-width: 520px) {
+  .hero-title-main { font-size: clamp(3.15rem, 16vw, 4rem); }
+  .hero-badge--status { left: -8px; }
+  .hero-badge--spec { right: -6px; }
+  .chart-wrap { height: 262px; }
+  .chart-details summary { font-size: 12px; }
+  .road-notes li { grid-template-columns: 86px minmax(0, 1fr); gap: 8px; }
+  .footer-bottom { justify-content: flex-start; }
+  .footer-bottom > span:first-child { flex-basis: 100%; }
+}
+
+@media (max-width: 380px) {
+  .stat { padding: 15px 12px; }
+  .stat-value { font-size: .98rem; }
+  .stat-label { font-size: 9px; letter-spacing: .05em; }
+  .hero-badge--status { left: -4px; padding: 10px 12px 10px 10px; }
+  .hero-badge--status strong { font-size: 15px; }
+  .hero-badge--spec { right: 0; padding: 11px 14px; }
+  .hero-badge--spec strong { font-size: 19px; }
+  .plan-list li { grid-template-columns: 78px minmax(0, 1fr) auto; gap: 8px; }
+  .plan-list time { font-size: 10px; }
+  .road-notes li { grid-template-columns: 1fr; gap: 2px; }
+  .spec-row { flex-wrap: wrap; gap: 4px 12px; }
+  .spec-row dd { text-align: left; }
+}

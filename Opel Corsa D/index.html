@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opel Corsa D — личный бортжурнал</title>
+  <meta name="description" content="Личный сайт об Opel Corsa D: характеристики, регламент обслуживания, расходы, история пробега и фотографии автомобиля.">
+  <meta name="theme-color" content="#141516">
+  <meta property="og:title" content="Opel Corsa D — личный бортжурнал">
+  <meta property="og:description" content="167 371 км, 89,76 л.с. и вся история обслуживания в одном месте.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/hero.css">
+  <link rel="stylesheet" href="styles/sections.css">
+  <link rel="stylesheet" href="styles/mileage.css">
+  <link rel="stylesheet" href="styles/footer.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- SVG-спрайт -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-logo" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M6 19.5h8.2l3.6-5.6 1.8 12.2 3.8-6.6H34" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 6.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9.5 18h5M10.5 21h3M12 3a6 6 0 0 0-3.8 10.6c.7.6 1.1 1.5 1.1 2.4h5.4c0-.9.4-1.8 1.1-2.4A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-brake" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2M6.3 6.3l1.5 1.5M16.2 16.2l1.5 1.5M17.7 6.3l-1.5 1.5M7.8 16.2l-1.5 1.5"/></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 3s6 6.2 6 10.2A6 6 0 0 1 6 13.2C6 9.2 12 3 12 3z"/><path d="M9.2 14.2a2.9 2.9 0 0 0 2.3 2.6"/></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8a2.5 2.5 0 1 1-2.5 2.5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2.5L4.5 14H10l-1 7.5L18.5 10H13l0-7.5z"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M19.2 14.6a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5v.3a2 2 0 1 1-4 0v-.2a1.7 1.7 0 0 0-1.1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.2a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3h.1a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.2a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.5 1h.3a2 2 0 1 1 0 4h-.2a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M9 12l2.2 2.2L15.2 10"/></symbol>
+    <symbol id="i-belt" viewBox="0 0 24 24"><circle cx="7" cy="15.5" r="3.8"/><circle cx="17" cy="8.5" r="3"/><path d="M10.5 13.2l4-2.2M10.6 18.6l5-1.4M14.6 7.4L6.7 11.9"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4.5 18a9 9 0 1 1 15 0"/><path d="M12 14l4.2-5.2"/><circle cx="12" cy="14" r="1.5"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H17v3.5"/><rect x="3.5" y="8.5" width="17" height="11.5" rx="3"/><path d="M16 14h1.5"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="16.5" rx="3"/><path d="M9 4.5h6V7H9zM9 12h6M9 16h4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 3.5h13.5A1.5 1.5 0 0 1 20 5v14.5H6.5A2.5 2.5 0 0 0 4 22V6a2.5 2.5 0 0 1 2.5-2.5H20"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M10 3.5l1.7 4.8L16.5 10l-4.8 1.7L10 16.5l-1.7-4.8L3.5 10l4.8-1.7L10 3.5z"/><path d="M18.5 14l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  </svg>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <!-- Шапка -->
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Opel Corsa D — к началу страницы">
+        <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"></use></svg>
+        <span class="brand-text">
+          <strong>Opel Corsa D</strong>
+          <small>личный бортжурнал</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="#about">О машине</a>
+        <a class="nav-link" href="#service">Обслуживание</a>
+        <a class="nav-link" href="#mileage">Пробег</a>
+        <a class="nav-link" href="#journal">Журнал</a>
+        <a class="nav-link" href="#gallery">Галерея</a>
+        <a class="nav-link nav-link--mobile" href="#docs">Документы</a>
+      </nav>
+
+      <a class="header-cta" href="#docs">
+        Документы
+        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <span class="hero-watermark" aria-hidden="true">CORSA</span>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span class="hero-eyebrow-dot"></span>
+            Личный бортжурнал · 98 регион
+          </p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-title-top">Opel</span>
+            <span class="hero-title-main">Corsa D<span class="hero-dot">.</span></span>
+          </h1>
+          <p class="hero-lead">
+            Серо-голубой хэтчбек с автоматической коробкой, 89,76 лошадиными силами и 167 371 км честного пробега. Здесь — всё, что важно знать о моей машине: обслуживание, расходы, история и планы.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#service">
+              Смотреть обслуживание
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+            </a>
+            <a class="btn btn--ghost" href="#mileage">
+              История пробега
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span class="plate-chip" aria-label="Госномер: Р 874 УО, регион 98">
+              <span class="plate-chip-number">Р 874 УО</span>
+              <span class="plate-chip-region">98</span>
+            </span>
+            <span class="hero-vin">VIN <span>W0L0SDL0886096858</span></span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-wrap">
+            <figure class="hero-photo">
+              <img src="assets/img/hero.jpg" width="1200" height="1500" alt="Серо-голубой Opel Corsa D на асфальте, вид спереди: эмблема Opel, фары и госномер Р 874 УО 98" fetchpriority="high">
+            </figure>
+            <div class="hero-badge hero-badge--status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <div>
+                <span class="hero-badge-label">На ходу · текущий пробег</span>
+                <strong>167 371 км</strong>
+              </div>
+            </div>
+            <div class="hero-badge hero-badge--spec">
+              <span class="hero-badge-label">Под капотом</span>
+              <strong>89,76 <small>л.с.</small></strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ключевые показатели -->
+    <section class="stats" aria-label="Ключевые показатели автомобиля">
+      <div class="container">
+        <div class="stats-card reveal">
+          <div class="stat">
+            <span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="#i-gauge"></use></svg></span>
+            <div class="stat-body">
+              <span class="stat-label">Текущий пробег</span>
+              <span class="stat-value"><span data-count="167371" data-decimals="0">167 371</span><small>км</small></span>
+            </div>
+          </div>
+          <div class="stat">
+            <span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
+            <div class="stat-body">
+              <span class="stat-label">Мощность двигателя</span>
+              <span class="stat-value"><span data-count="89.76" data-decimals="2">89,76</span><small>л.с.</small></span>
+            </div>
+          </div>
+          <div class="stat">
+            <span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="#i-wallet"></use></svg></span>
+            <div class="stat-body">
+              <span class="stat-label">Расходы на обслуживание</span>
+              <span class="stat-value"><span data-count="96930" data-decimals="0">96 930</span><small>₽</small></span>
+            </div>
+          </div>
+          <div class="stat">
+            <span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="#i-gear"></use></svg></span>
+            <div class="stat-body">
+              <span class="stat-label">Коробка передач</span>
+              <span class="stat-value">АКПП</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. О машине -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">01</span><span class="eyebrow-line"></span>О машине</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="about-title">Не просто машина,<br>а <span class="accent-text">часть маршрута.</span></h2>
+            <div class="section-lead">
+              <p>Opel Corsa D — компактный хэтчбек, который уверенно справляется с городской суетой. Серо-голубой кузов, автоматическая коробка и почти 90 лошадиных сил: ровно столько, сколько нужно для комфортных ежедневных поездок.</p>
+              <p>Этот сайт — личная карточка автомобиля. Все данные собраны из моего бортжурнала в Notion: от регламента ТО до каждой отметки пробега. Так проще следить за состоянием машины и ничего не забывать.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <div class="about-highlight">
+              <span class="about-highlight-label">Главное сейчас</span>
+              <p>Пробег — <strong>167 371 км</strong>, впереди плановая замена масла и ещё несколько пунктов регламента. А пока — каждый день за рулём.</p>
+            </div>
+            <ul class="about-tags" aria-label="Особенности автомобиля">
+              <li><span class="tag-dot tag-dot--amber"></span>Серо-голубой металлик</li>
+              <li><span class="tag-dot tag-dot--steel"></span>Автоматическая коробка</li>
+              <li><span class="tag-dot tag-dot--dark"></span>98 регион</li>
+            </ul>
+          </div>
+
+          <aside class="spec-card reveal" aria-label="Карточка автомобиля">
+            <div class="spec-head">
+              <h3>Карточка автомобиля</h3>
+              <span class="mini-badge">из бортжурнала</span>
+            </div>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt>Модель</dt>
+                <dd>Opel Corsa D</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Мощность</dt>
+                <dd>89,76 л.с.</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Коробка передач</dt>
+                <dd>автоматическая (АКПП)</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Госномер</dt>
+                <dd>Р 874 УО 98</dd>
+              </div>
+              <div class="spec-row spec-row--vin">
+                <dt>VIN</dt>
+                <dd>
+                  <span class="vin-value" id="vin-value">W0L0SDL0886096858</span>
+                  <button class="copy-btn" type="button" id="copy-vin" aria-label="Скопировать VIN">
+                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-copy"></use></svg>
+                  </button>
+                </dd>
+              </div>
+              <div class="spec-row">
+                <dt>Пробег</dt>
+                <dd>167 371 км <small>на 17.11.2026</small></dd>
+              </div>
+              <div class="spec-row">
+                <dt>Цвет</dt>
+                <dd class="spec-color"><span class="color-swatch" aria-hidden="true"></span>серо-голубой металлик</dd>
+              </div>
+            </dl>
+            <p class="spec-foot">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"></use></svg>
+              Пробег актуален на 17 ноября 2026 года.
+            </p>
+          </aside>
+        </div>
+
+        <figure class="about-photo reveal">
+          <img src="assets/img/wide.jpg" width="1800" height="1261" loading="lazy" alt="Opel Corsa D целиком: вид спереди на фоне серого забора и пасмурного неба">
+          <figcaption class="about-photo-caption">
+            <span class="about-photo-title">Opel Corsa D · вид спереди</span>
+            <span class="about-photo-sub">Ноябрь 2026 · 98 регион</span>
+          </figcaption>
+          <span class="about-photo-tag">167 371 км</span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 02. Планы и заботы -->
+    <section class="section attention" id="attention" aria-labelledby="attention-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">02</span><span class="eyebrow-line"></span>Планы и заботы</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="attention-title">Что требует <span class="accent-text">внимания</span></h2>
+            <div class="section-lead">
+              <p>Короткий список покупок и ближайшие точки регламента. Всё, что не стоит откладывать в долгий ящик.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="attention-grid">
+          <article class="attn-card attn-card--dark reveal">
+            <svg class="attn-watermark" aria-hidden="true"><use href="#i-bulb"></use></svg>
+            <div class="attn-top">
+              <span class="pill pill--amber">Напоминалка</span>
+              <span class="attn-count">2 задачи</span>
+            </div>
+            <h3>Скоро в списке покупок</h3>
+            <ul class="todo-list">
+              <li>
+                <span class="todo-icon"><svg class="icon" aria-hidden="true"><use href="#i-bulb"></use></svg></span>
+                <div class="todo-body">
+                  <span class="todo-tag">Свет</span>
+                  <strong>Купить лампочку для фары</strong>
+                </div>
+              </li>
+              <li>
+                <span class="todo-icon"><svg class="icon" aria-hidden="true"><use href="#i-brake"></use></svg></span>
+                <div class="todo-body">
+                  <span class="todo-tag">Тормоза</span>
+                  <strong>Заказать колодки передние тормозные</strong>
+                </div>
+              </li>
+            </ul>
+            <p class="attn-foot">Отметки из личного бортжурнала</p>
+          </article>
+
+          <article class="attn-card attn-card--light reveal" style="--reveal-delay: .08s">
+            <div class="attn-top">
+              <span class="pill pill--soft">Ближайшее ТО</span>
+              <span class="attn-muted">по пробегу</span>
+            </div>
+            <h3>Замена масла в двигателе с фильтром</h3>
+            <div class="next-meta">
+              <div class="next-meta-item">
+                <span>Следующая дата</span>
+                <strong>2 ноября 2027</strong>
+              </div>
+              <div class="next-meta-item">
+                <span>Следующий пробег</span>
+                <strong>174 512 км</strong>
+              </div>
+            </div>
+            <div class="progress-block">
+              <div class="progress-head">
+                <span>Осталось до замены</span>
+                <strong>7 141 км</strong>
+              </div>
+              <div class="progress-track" role="img" aria-label="Осталось 7 141 км из 7 500 км ресурса">
+                <span class="progress-fill" style="width: 95.2%"></span>
+              </div>
+              <div class="progress-foot">
+                <span>из 7 500 км межсервисного интервала</span>
+                <span>95%</span>
+              </div>
+            </div>
+            <p class="attn-note">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"></use></svg>
+              Также по регламенту предстоит заменить фильтр системы вентиляции.
+            </p>
+          </article>
+
+          <article class="attn-card attn-card--light reveal" style="--reveal-delay: .16s">
+            <div class="attn-top">
+              <span class="pill pill--soft">Дальше по плану</span>
+              <span class="attn-muted">4 пункта</span>
+            </div>
+            <h3>Ближайшие ориентиры</h3>
+            <ul class="plan-list">
+              <li>
+                <time datetime="2027-10-27">27.10.2027</time>
+                <div><strong>Свечи зажигания</strong><span>194 050 км</span></div>
+                <svg class="icon icon--sm plan-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+              </li>
+              <li>
+                <time datetime="2028-07-18">18.07.2028</time>
+                <div><strong>Масло в АКПП</strong><span>225 000 км</span></div>
+                <svg class="icon icon--sm plan-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+              </li>
+              <li>
+                <time datetime="2028-10-18">18.10.2028</time>
+                <div><strong>Тормозная жидкость</strong><span>по дате</span></div>
+                <svg class="icon icon--sm plan-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+              </li>
+              <li>
+                <time datetime="2029-10-18">18.10.2029</time>
+                <div><strong>Ремень ГРМ</strong><span>по дате</span></div>
+                <svg class="icon icon--sm plan-arrow" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Регламент -->
+    <section class="section service" id="service" aria-labelledby="service-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">03</span><span class="eyebrow-line"></span>Регламент</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="service-title">Техническое <span class="accent-text">обслуживание</span></h2>
+            <div class="section-lead">
+              <p>Шесть позиций, по которым ведётся контроль: следующая дата, целевой пробег и межсервисный интервал.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
+            </div>
+            <h3>Замена свечей зажигания</h3>
+            <div class="service-when">
+              <div><span>Следующая дата</span><strong>27.10.2027</strong></div>
+              <div><span>Следующий пробег</span><strong>194 050 км</strong></div>
+            </div>
+            <div class="service-interval">
+              <span>Интервал</span>
+              <div class="chip-row"><span class="chip">18 мес.</span><span class="chip">30 000 км</span></div>
+            </div>
+          </article>
+
+          <article class="service-card service-card--featured reveal" style="--reveal-delay: .06s">
+            <div class="service-top">
+              <div class="service-top-left">
+                <span class="service-num">02</span>
+                <span class="service-badge">Ближайшее по пробегу</span>
+              </div>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-droplet"></use></svg></span>
+            </div>
+            <h3>Замена масла в двигателе с фильтром</h3>
+            <div class="service-when">
+              <div><span>Следующая дата</span><strong>02.11.2027</strong></div>
+              <div><span>Следующий пробег</span><strong>174 512 км</strong></div>
+            </div>
+            <div class="service-interval">
+              <span>Интервал</span>
+              <div class="chip-row"><span class="chip">12 мес.</span><span class="chip">7 500 км</span></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal" style="--reveal-delay: .12s">
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-wind"></use></svg></span>
+            </div>
+            <h3>Замена фильтра системы вентиляции</h3>
+            <div class="service-when">
+              <div><span>Следующая дата</span><strong>02.11.2027</strong></div>
+              <div><span>Следующий пробег</span><strong>174 512 км</strong></div>
+            </div>
+            <div class="service-interval">
+              <span>Интервал</span>
+              <div class="chip-row"><span class="chip">12 мес.</span><span class="chip">7 500 км</span></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">04</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-gear"></use></svg></span>
+            </div>
+            <h3>Замена масла в АКПП</h3>
+            <div class="service-when">
+              <div><span>Следующая дата</span><strong>18.07.2028</strong></div>
+              <div><span>Следующий пробег</span><strong>225 000 км</strong></div>
+            </div>
+            <div class="service-interval">
+              <span>Интервал</span>
+              <div class="chip-row"><span class="chip">24 мес.</span><span class="chip">60 000 км</span></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal" style="--reveal-delay: .06s">
+            <div class="service-top">
+              <span class="service-num">05</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+            </div>
+            <h3>Замена тормозной жидкости</h3>
+            <div class="service-when">
+              <div><span>Следующая дата</span><strong>18.10.2028</strong></div>
+              <div><span>Следующий пробег</span><strong class="when-muted">по дате</strong></div>
+            </div>
+            <div class="service-interval">
+              <span>Интервал</span>
+              <div class="chip-row"><span class="chip">24 мес.</span><span class="chip">30 000 км</span></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal" style="--reveal-delay: .12s">
+            <div class="service-top">
+              <span class="service-num">06</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-belt"></use></svg></span>
+            </div>
+            <h3>Замена зубчатого ремня ГРМ</h3>
+            <div class="service-when">
+              <div><span>Следующая дата</span><strong>18.10.2029</strong></div>
+              <div><span>Следующий пробег</span><strong class="when-muted">по дате</strong></div>
+            </div>
+            <div class="service-interval">
+              <span>Интервал</span>
+              <div class="chip-row"><span class="chip">36 мес.</span><span class="chip">90 000 км</span></div>
+            </div>
+          </article>
+        </div>
+
+        <p class="service-note reveal">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"></use></svg>
+          Регламент синхронизирован с бортжурналом. Для позиций «по дате» пробег не является триггером замены.
+        </p>
+      </div>
+    </section>
+
+    <!-- 04. Журнал обслуживания -->
+    <section class="section journal" id="journal" aria-labelledby="journal-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">04</span><span class="eyebrow-line"></span>История расходов</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="journal-title">Журнал <span class="accent-text">обслуживания</span></h2>
+            <div class="section-lead">
+              <p>Все работы, сервисы и суммы — от плановой замены масла до ремонта блока управления двигателем.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="journal-summary">
+          <div class="total-card reveal">
+            <div>
+              <span class="kicker kicker--light">Всего за обслуживание</span>
+              <div class="total-value"><span data-count="96930" data-decimals="0">96 930</span><span class="currency">₽</span></div>
+            </div>
+            <p>6 выполненных работ и одна запланированная. В расчёт входят ремонт, расходники и сезонная переобувка.</p>
+          </div>
+
+          <div class="breakdown-card reveal" style="--reveal-delay: .08s">
+            <div class="breakdown-head">
+              <h3>Из чего складывается сумма</h3>
+              <span>96 930 ₽</span>
+            </div>
+            <div class="stacked-bar" aria-hidden="true">
+              <span style="flex-grow: 55.7; background: var(--c1)"></span>
+              <span style="flex-grow: 23.9; background: var(--c2)"></span>
+              <span style="flex-grow: 10.3; background: var(--c3)"></span>
+              <span style="flex-grow: 5.2; background: var(--c4)"></span>
+              <span style="flex-grow: 2.9; background: var(--c5)"></span>
+              <span style="flex-grow: 2.0; background: var(--c6)"></span>
+            </div>
+            <ul class="breakdown-legend">
+              <li><i style="background: var(--c1)"></i><span>Ремонт ЭБУ двигателя</span><strong>54 000 ₽</strong><em>56%</em></li>
+              <li><i style="background: var(--c2)"></i><span>Ремонт подвески</span><strong>23 130 ₽</strong><em>24%</em></li>
+              <li><i style="background: var(--c3)"></i><span>Частичная замена масла в АКПП</span><strong>10 000 ₽</strong><em>10%</em></li>
+              <li><i style="background: var(--c4)"></i><span>Замена масла в двигателе</span><strong>5 000 ₽</strong><em>5%</em></li>
+              <li><i style="background: var(--c5)"></i><span>Переобувка шин</span><strong>2 800 ₽</strong><em>3%</em></li>
+              <li><i style="background: var(--c6)"></i><span>Смена масла и диагностика</span><strong>2 000 ₽</strong><em>2%</em></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="journal-card reveal">
+          <div class="journal-toolbar">
+            <h3>Хронология работ</h3>
+            <div class="filters" role="group" aria-label="Фильтр записей журнала">
+              <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Все <span>7</span></button>
+              <button class="filter" type="button" data-filter="done" aria-pressed="false">Выполнено <span>6</span></button>
+              <button class="filter" type="button" data-filter="planned" aria-pressed="false">В плане <span>1</span></button>
+            </div>
+          </div>
+
+          <div class="journal-list" id="journal-list">
+            <article class="journal-row" data-status="done">
+              <div class="journal-date">
+                <time datetime="2026-11-06">06.11.2026</time>
+                <span class="status status--done"><i></i>Выполнено</span>
+              </div>
+              <div class="journal-main">
+                <h4>Ремонт подвески</h4>
+                <p><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg>У Игоря</p>
+              </div>
+              <div class="journal-cost"><strong>23 130 ₽</strong></div>
+            </article>
+
+            <article class="journal-row" data-status="done">
+              <div class="journal-date">
+                <time datetime="2026-11-04">04.11.2026</time>
+                <span class="status status--done"><i></i>Выполнено</span>
+              </div>
+              <div class="journal-main">
+                <h4>Переобувка шин на зимний комплект</h4>
+                <p><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg>У Игоря шиномонтаж</p>
+              </div>
+              <div class="journal-cost"><strong>2 800 ₽</strong></div>
+            </article>
+
+            <article class="journal-row" data-status="done">
+              <div class="journal-date">
+                <time datetime="2026-11-02">02.11.2026</time>
+                <span class="status status--done"><i></i>Выполнено</span>
+              </div>
+              <div class="journal-main">
+                <h4>Смена масла и диагностика</h4>
+                <p><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg>У Игоря</p>
+              </div>
+              <div class="journal-cost"><strong>2 000 ₽</strong></div>
+            </article>
+
+            <article class="journal-row" data-status="planned">
+              <div class="journal-date">
+                <time datetime="2026-10-18">18.10.2026</time>
+                <span class="status status--planned"><i></i>В плане</span>
+              </div>
+              <div class="journal-main">
+                <h4>Выполнить диагностику</h4>
+                <p><svg class="icon icon--sm" aria-hidden="true"><use href="#i-calendar"></use></svg>Сервис пока не выбран</p>
+              </div>
+              <div class="journal-cost"><span class="journal-cost-empty">ожидает выполнения</span></div>
+            </article>
+
+            <article class="journal-row" data-status="done">
+              <div class="journal-date">
+                <time datetime="2026-07-18">18.07.2026</time>
+                <span class="status status--done"><i></i>Выполнено</span>
+              </div>
+              <div class="journal-main">
+                <h4>Частичная замена масла в АКПП</h4>
+                <p><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg>У Игоря</p>
+              </div>
+              <div class="journal-cost"><strong>10 000 ₽</strong></div>
+            </article>
+
+            <article class="journal-row" data-status="done">
+              <div class="journal-date">
+                <time datetime="2026-04-27">27.04.2026</time>
+                <span class="status status--done"><i></i>Выполнено</span>
+              </div>
+              <div class="journal-main">
+                <h4>Ремонт блока управления двигателем</h4>
+                <p><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg>У Игоря</p>
+              </div>
+              <div class="journal-cost"><strong>54 000 ₽</strong></div>
+            </article>
+
+            <article class="journal-row" data-status="done">
+              <div class="journal-date">
+                <time datetime="2026-01-17">17.01.2026</time>
+                <span class="status status--done"><i></i>Выполнено</span>
+              </div>
+              <div class="journal-main">
+                <h4>Замена масла в двигателе</h4>
+                <p><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg>Шиномонтаж на Бестужевской</p>
+              </div>
+              <div class="journal-cost"><strong>5 000 ₽</strong></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. Пробег -->
+    <section class="section mileage" id="mileage" aria-labelledby="mileage-title">
+      <div class="container">
+        <div class="section-head section-head--dark reveal">
+          <p class="eyebrow eyebrow--dark"><span class="eyebrow-num">05</span><span class="eyebrow-line"></span>Одометр</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="mileage-title">Каждый километр — <span class="accent-text">на учёте.</span></h2>
+            <div class="section-lead section-lead--dark">
+              <p>От первой записи в ноябре 2025 года до текущих 167 371 км — история пробега в одной динамике. Наведите на точку, чтобы увидеть дату и заметку.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mileage-layout">
+          <div class="chart-card reveal">
+            <div class="chart-head">
+              <div>
+                <span class="kicker kicker--light">Динамика пробега</span>
+                <h3>Ноябрь 2025 — ноябрь 2026</h3>
+              </div>
+              <div class="chart-legend"><span class="legend-dot"></span>Пробег, км</div>
+            </div>
+
+            <div class="chart-wrap" id="mileage-chart-wrap">
+              <div class="chart-tooltip" id="chart-tooltip" aria-hidden="true"></div>
+              <svg id="mileage-chart" class="mileage-chart" role="img" aria-label="График роста пробега с 161 520 км в ноябре 2025 года до 167 371 км в ноябре 2026 года"></svg>
+              <noscript>
+                <p class="chart-noscript">Для интерактивного графика включите JavaScript. Все отметки пробега доступны в таблице ниже.</p>
+              </noscript>
+            </div>
+
+            <details class="chart-details">
+              <summary>Все отметки пробега <span>10</span></summary>
+              <div class="table-scroll">
+                <table class="mileage-table">
+                  <thead>
+                    <tr><th scope="col">Дата</th><th scope="col">Пробег</th><th scope="col">Комментарий</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>05.11.2025</td><td>161 520 км</td><td>—</td></tr>
+                    <tr><td>17.01.2026</td><td>162 608 км</td><td>Обновил масло</td></tr>
+                    <tr><td>29.03.2026</td><td>163 493 км</td><td>Залил масло (т.к. закончилось)</td></tr>
+                    <tr><td>04.05.2026</td><td>164 050 км</td><td>Ремонт авто</td></tr>
+                    <tr><td>02.06.2026</td><td>164 185 км</td><td>—</td></tr>
+                    <tr><td>12.06.2026</td><td>164 198 км</td><td>—</td></tr>
+                    <tr><td>02.09.2026</td><td>166 107 км</td><td>—</td></tr>
+                    <tr><td>08.09.2026</td><td>166 107 км</td><td>—</td></tr>
+                    <tr><td>01.11.2026</td><td>167 012 км</td><td>—</td></tr>
+                    <tr><td>17.11.2026</td><td>167 371 км</td><td>Текущий пробег</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          </div>
+
+          <aside class="mileage-side" aria-label="Сводка по пробегу">
+            <div class="mileage-highlight reveal">
+              <span class="kicker kicker--ink">Прирост за год</span>
+              <div class="highlight-value">+5 851 <small>км</small></div>
+              <p>С 5 ноября 2025 по 17 ноября 2026</p>
+            </div>
+
+            <div class="mileage-mini-grid">
+              <div class="mileage-mini reveal" style="--reveal-delay: .06s">
+                <span>В среднем в месяц</span>
+                <strong id="avg-per-month">≈ 472 км</strong>
+              </div>
+              <div class="mileage-mini reveal" style="--reveal-delay: .12s">
+                <span>Отметок в журнале</span>
+                <strong>10</strong>
+              </div>
+            </div>
+
+            <div class="notes-card reveal" style="--reveal-delay: .16s">
+              <div class="notes-head">
+                <h3>Заметки на пути</h3>
+                <span>4</span>
+              </div>
+              <ul class="road-notes">
+                <li>
+                  <time datetime="2026-11-17">17 ноя 2026</time>
+                  <p>Текущий пробег</p>
+                </li>
+                <li>
+                  <time datetime="2026-05-04">04 мая 2026</time>
+                  <p>Ремонт авто</p>
+                </li>
+                <li>
+                  <time datetime="2026-03-29">29 мар 2026</time>
+                  <p>Залил масло (т.к. закончилось)</p>
+                </li>
+                <li>
+                  <time datetime="2026-01-17">17 янв 2026</time>
+                  <p>Обновил масло</p>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. Галерея -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">06</span><span class="eyebrow-line"></span>Фотографии</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="gallery-title">Corsa D <span class="accent-text">крупным планом.</span></h2>
+            <div class="section-lead">
+              <p>Один ноябрьский день, серое небо и детали, которые нравятся в этой машине больше всего. Нажмите на фото, чтобы открыть его целиком.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-item--wide reveal" type="button" data-lightbox data-src="assets/img/wide.jpg" data-title="Вид спереди" data-caption="Ноябрь 2026 · 98 регион" aria-label="Открыть фотографию: вид спереди">
+            <img src="assets/img/wide.jpg" width="1800" height="1261" loading="lazy" alt="Opel Corsa D, вид спереди целиком">
+            <span class="gallery-index">01</span>
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow-up-right"></use></svg></span>
+            <span class="gallery-caption"><strong>Вид спереди</strong><small>Ноябрь 2026 · 98 регион</small></span>
+          </button>
+
+          <button class="gallery-item gallery-item--grille reveal" type="button" data-lightbox data-src="assets/img/detail-grille.jpg" data-title="Эмблема и решётка" data-caption="Лаконичный передок и узнаваемый силуэт" aria-label="Открыть фотографию: эмблема и решётка" style="--reveal-delay: .06s">
+            <img src="assets/img/detail-grille.jpg" width="1100" height="712" loading="lazy" alt="Эмблема Opel и чёрная решётка радиатора крупным планом">
+            <span class="gallery-index">02</span>
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow-up-right"></use></svg></span>
+            <span class="gallery-caption"><strong>Эмблема и решётка</strong><small>Лаконичный передок</small></span>
+          </button>
+
+          <button class="gallery-item gallery-item--headlight reveal" type="button" data-lightbox data-src="assets/img/detail-headlight.jpg" data-title="Головной свет" data-caption="Крупные блок-фары с прозрачными плафонами" aria-label="Открыть фотографию: головной свет" style="--reveal-delay: .12s">
+            <img src="assets/img/detail-headlight.jpg" width="900" height="831" loading="lazy" alt="Левая блок-фара Opel Corsa D с прозрачным плафоном">
+            <span class="gallery-index">03</span>
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow-up-right"></use></svg></span>
+            <span class="gallery-caption"><strong>Головной свет</strong><small>Блок-фары</small></span>
+          </button>
+
+          <button class="gallery-item gallery-item--wheel reveal" type="button" data-lightbox data-src="assets/img/detail-wheel.jpg" data-title="Колёса и порог" data-caption="Тёмные диски и противотуманная фара в бампере" aria-label="Открыть фотографию: колёса и порог" style="--reveal-delay: .18s">
+            <img src="assets/img/detail-wheel.jpg" width="760" height="1066" loading="lazy" alt="Переднее колесо и противотуманная фара Opel Corsa D">
+            <span class="gallery-index">04</span>
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow-up-right"></use></svg></span>
+            <span class="gallery-caption"><strong>Колёса и порог</strong><small>Детали</small></span>
+          </button>
+
+          <div class="gallery-quote reveal" style="--reveal-delay: .24s">
+            <blockquote>Красивая машина — та, за которой ухаживают.</blockquote>
+            <div class="gallery-quote-footer">
+              <span>Из личного архива · ноябрь 2026</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-logo"></use></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. Документы -->
+    <section class="section docs" id="docs" aria-labelledby="docs-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">07</span><span class="eyebrow-line"></span>Документы</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="docs-title">Документы и <span class="accent-text">справочник.</span></h2>
+            <div class="section-lead">
+              <p>Полезные материалы, собранные в личном бортжурнале Notion. Открываются в новой вкладке.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="docs-grid">
+          <a class="doc-card reveal" href="https://crocus-vanadium-9c2.notion.site/3f697d352d348021ae8dd510e8db0b53?pvs=25" target="_blank" rel="noopener noreferrer">
+            <div class="doc-top">
+              <span class="doc-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span>
+              <span class="doc-num">01</span>
+            </div>
+            <span class="doc-tag">Справочник</span>
+            <h3>Инструкция</h3>
+            <p>Руководство по эксплуатации, памятки и ответы на частые вопросы.</p>
+            <span class="doc-link">Открыть в Notion <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+
+          <a class="doc-card reveal" href="https://crocus-vanadium-9c2.notion.site/3fc97d352d34804c95d6ee2330d1316d?pvs=25" target="_blank" rel="noopener noreferrer" style="--reveal-delay: .08s">
+            <div class="doc-top">
+              <span class="doc-icon"><svg class="icon" aria-hidden="true"><use href="#i-droplet"></use></svg></span>
+              <span class="doc-num">02</span>
+            </div>
+            <span class="doc-tag">Расходники</span>
+            <h3>Масло</h3>
+            <p>Какое масло используется, допуски и заметки по замене.</p>
+            <span class="doc-link">Открыть в Notion <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+
+          <a class="doc-card reveal" href="https://crocus-vanadium-9c2.notion.site/41197d352d348030b5fdd3b5e49790c0?pvs=25" target="_blank" rel="noopener noreferrer" style="--reveal-delay: .16s">
+            <div class="doc-top">
+              <span class="doc-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg></span>
+              <span class="doc-num">03</span>
+            </div>
+            <span class="doc-tag">Уход</span>
+            <h3>Мойка</h3>
+            <p>Заметки об уходе за кузовом и проверенных местах.</p>
+            <span class="doc-link">Открыть в Notion <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Финальный призыв -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta-inner reveal">
+        <div class="cta-copy">
+          <p class="eyebrow eyebrow--ink"><span class="eyebrow-num">Финал</span><span class="eyebrow-line"></span>Немного итога</p>
+          <h2 id="cta-title">167 371 км —<br>и это только начало.</h2>
+        </div>
+        <div class="cta-side">
+          <p>Следим за регламентом, записываем расходы и продолжаем путь. Всё самое важное о машине — в одном месте.</p>
+          <a class="btn btn--dark" href="#top">
+            Вернуться к началу
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Opel Corsa D — к началу страницы">
+            <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"></use></svg>
+            <span class="brand-text">
+              <strong>Opel Corsa D</strong>
+              <small>личный бортжурнал</small>
+            </span>
+          </a>
+          <p>Неофициальный личный сайт об Opel Corsa D: обслуживание, пробег и история одной машины.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Разделы сайта">
+          <h3>Разделы</h3>
+          <a href="#about">О машине</a>
+          <a href="#service">Обслуживание</a>
+          <a href="#journal">Журнал</a>
+          <a href="#mileage">Пробег</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#docs">Документы</a>
+        </nav>
+
+        <div class="footer-col">
+          <h3>Бортжурнал</h3>
+          <a href="https://crocus-vanadium-9c2.notion.site/Opel-Corsa-D-3f297d352d34807da96ede38588baaa2?source=copy_link" target="_blank" rel="noopener noreferrer">Открыть в Notion <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+          <span>Обновлено 17.11.2026</span>
+          <span>VIN W0L0SDL0886096858</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Opel Corsa D · личный проект</span>
+        <span class="footer-plate">Р 874 УО 98</span>
+        <a href="#top">Наверх <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Лайтбокс -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Закрыть просмотр">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Предыдущее фото">
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption>
+        <div>
+          <strong id="lightbox-title"></strong>
+          <span id="lightbox-caption"></span>
+        </div>
+        <span class="lightbox-counter"><span id="lightbox-current">1</span> / <span id="lightbox-total">4</span></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Следующее фото">
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -32,6 +32,7 @@
   const primaryNav = doc.getElementById('primary-nav');
   const navBackdrop = doc.getElementById('nav-backdrop');
   const navLinks = Array.from(doc.querySelectorAll('.nav .nav-link'));
+  const headerCta = doc.querySelector('.header-cta');
   const spySections = ['about', 'service', 'journal', 'mileage', 'gallery', 'docs']
     .map((id) => doc.getElementById(id))
     .filter(Boolean);
@@ -48,6 +49,7 @@
     navLinks.forEach((link) => {
       link.classList.toggle('is-active', link.getAttribute('href') === '#' + currentId);
     });
+    if (headerCta) headerCta.classList.toggle('is-active', currentId === 'docs');
   }
 
   function onScroll() {
@@ -425,7 +427,7 @@
         const label = formatLongDate(point.dateObj) + ': ' + formatInt(point.km) + ' км' +
           (point.note ? '. ' + point.note : '');
         pointsMarkup += '<g class="chart-point-group">' +
-          '<circle class="chart-hit" cx="' + point.x.toFixed(2) + '" cy="' + point.y.toFixed(2) + '" r="17"/>' +
+          '<circle class="chart-hit" cx="' + point.x.toFixed(2) + '" cy="' + point.y.toFixed(2) + '" r="20"/>' +
           '<circle class="chart-point" data-index="' + index + '" cx="' + point.x.toFixed(2) + '" cy="' + point.y.toFixed(2) +
           '" r="5" tabindex="0" role="img" aria-label="' + escapeHtml(label) + '"/>' +
           '</g>';

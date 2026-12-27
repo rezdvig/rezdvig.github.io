@@ -306,6 +306,7 @@
 .mileage-mini {
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   gap: 5px;
   min-width: 0;
   padding: 18px 18px 16px;

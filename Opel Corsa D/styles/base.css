@@ -269,7 +269,8 @@ h1, h2, h3, h4, p, figure, dl, dd, blockquote { margin: 0; }
   white-space: nowrap;
   transition: background .25s, color .25s, border-color .25s;
 }
-.header-cta:hover {
+.header-cta:hover,
+.header-cta.is-active {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--ink);

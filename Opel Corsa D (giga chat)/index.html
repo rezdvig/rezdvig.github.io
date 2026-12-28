@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Opel Corsa D</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #005a9c; /* Цвет Opel */
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        nav {
+            background-color: #333;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+        .gallery img {
+            max-width: 45%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        h1, h2 {
+            color: #005a9c;
+        }
+        .specs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .spec-item {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-left: 5px solid #005a9c;
+            border-radius: 4px;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #333;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Добро пожаловать на сайт моей Opel Corsa D</h1>
+        <p>История, характеристики и фото моего верного спутника</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="history.html">История модели</a>
+        <a href="specs.html">Характеристики</a>
+        <a href="contact.html">О владельце</a>
+    </nav>
+
+    <div class="container">
+        <h2>Мой автомобиль</h2>
+        <p>Opel Corsa D — это четвертое поколение популярного городского автомобиля. Компактный, маневренный и надежный. Именно такой автомобиль стал моим выбором.</p>
+        
+        <div class="gallery">
+            <img src="image/2026-11-07 13-42-14.png" alt="Opel Corsa D - Вид спереди">
+            <img src="image/2026-11-07 13-42-141.png" alt="Opel Corsa D - Вид спереди (2)">
+        </div>
+
+        <h2>Немного о машине</h2>
+        <p>На фотографиях вы видите мой автомобиль в сером цвете. Это практичный городской хэтчбек, который отлично справляется с повседневными задачами. 
+        Автомобиль оснащен всеми необходимыми системами безопасности и комфорта для своего времени.</p>
+
+        <div class="specs">
+            <div class="spec-item">
+                <h3>Марка</h3>
+                <p>Opel</p>
+            </div>
+            <div class="spec-item">
+                <h3>Модель</h3>
+                <p>Corsa D</p>
+            </div>
+            <div class="spec-item">
+                <h3>Тип кузова</h3>
+                <p>Хэтчбек</p>
+            </div>
+            <div class="spec-item">
+                <h3>Год выпуска</h3>
+                <p>2006–2014</p>
+            </div>
+        </div>
+
+        <div class="service-summary">
+            <h2>Актуальное состояние</h2>
+            <p><strong>Текущий пробег:</strong> 167 371 км (на 17 ноября 2026 г.)</p>
+            <h3>Последние работы по ТО</h3>
+            <ul>
+                <li><strong>Ремонт подвески</strong> — 06.11.2026 (Стоимость: 23 130 ₽)</li>
+                <li><strong>Переобувка шин на зимний комплект</strong> — 04.11.2026 (Стоимость: 2 800 ₽)</li>
+                <li><strong>Смена масла и диагностика</strong> — 02.11.2026 (Стоимость: 2 000 ₽)</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Сайт посвящен Opel Corsa D. Все права защищены.</p>
+    </footer>
+</body>
+</html>
